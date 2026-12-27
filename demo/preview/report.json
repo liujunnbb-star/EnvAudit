@@ -1,0 +1,203 @@
+{
+  "summary": {
+    "repo": "project",
+    "manifests": 2,
+    "python_files": 2,
+    "declared_entries": 9,
+    "python_versions": [],
+    "errors": 3,
+    "warnings": 5,
+    "infos": 3
+  },
+  "dependencies": [
+    {
+      "pkg": "numpy",
+      "raw": "numpy=2.0.1",
+      "spec": "=2.0.1",
+      "exact": "2.0.1",
+      "pinned": true,
+      "kind": "pkg",
+      "marker": "",
+      "source": "environment.yml",
+      "line": 5
+    },
+    {
+      "pkg": "pyyaml",
+      "raw": "pyyaml==6.0.2",
+      "spec": "==6.0.2",
+      "exact": "6.0.2",
+      "pinned": true,
+      "kind": "pkg",
+      "marker": "",
+      "source": "environment.yml",
+      "line": 8
+    },
+    {
+      "pkg": "numpy",
+      "raw": "numpy==1.26.4",
+      "spec": "==1.26.4",
+      "exact": "1.26.4",
+      "pinned": true,
+      "kind": "pkg",
+      "marker": "",
+      "source": "requirements.txt",
+      "line": 1
+    },
+    {
+      "pkg": "pyyaml",
+      "raw": "pyyaml>=6.0",
+      "spec": ">=6.0",
+      "exact": null,
+      "pinned": false,
+      "kind": "pkg",
+      "marker": "",
+      "source": "requirements.txt",
+      "line": 2
+    },
+    {
+      "pkg": "pywin32",
+      "raw": "pywin32==306",
+      "spec": "==306",
+      "exact": "306",
+      "pinned": true,
+      "kind": "pkg",
+      "marker": "",
+      "source": "requirements.txt",
+      "line": 3
+    },
+    {
+      "pkg": "numpy",
+      "raw": "numpy==1.26.4",
+      "spec": "==1.26.4",
+      "exact": "1.26.4",
+      "pinned": true,
+      "kind": "pkg",
+      "marker": "",
+      "source": "requirements.txt",
+      "line": 4
+    },
+    {
+      "pkg": "custom-wheel",
+      "raw": "custom-wheel @ file:///C:/Users/demo/wheels/custom_wheel-0.1.0-py3-none-any.whl",
+      "spec": "custom-wheel @ file:///C:/Users/demo/wheels/custom_wheel-0.1.0-py3-none-any.whl",
+      "exact": null,
+      "pinned": false,
+      "kind": "local",
+      "marker": "",
+      "source": "requirements.txt",
+      "line": 5
+    },
+    {
+      "pkg": "helper-lib",
+      "raw": "git+https://github.com/example-org/helper-lib.git@main",
+      "spec": "git+https://github.com/example-org/helper-lib.git@main",
+      "exact": null,
+      "pinned": false,
+      "kind": "vcs",
+      "marker": "",
+      "source": "requirements.txt",
+      "line": 6
+    },
+    {
+      "pkg": "scipy",
+      "raw": "scipy==1.11.4",
+      "spec": "==1.11.4",
+      "exact": "1.11.4",
+      "pinned": true,
+      "kind": "pkg",
+      "marker": "",
+      "source": "requirements.txt",
+      "line": 7
+    }
+  ],
+  "issues": [
+    {
+      "severity": "ERROR",
+      "code": "VERSION_CONFLICT",
+      "path": "numpy",
+      "line": null,
+      "message": "conflicting exact versions for 'numpy': 1.26.4 (requirements.txt:1, requirements.txt:4) vs 2.0.1 (environment.yml:5)",
+      "hint": "Align exact versions across requirements.txt, pyproject.toml, and environment.yml."
+    },
+    {
+      "severity": "ERROR",
+      "code": "LOCAL_FILE_DEP",
+      "path": "requirements.txt",
+      "line": 5,
+      "message": "local/machine-specific dependency path: custom-wheel @ file:///C:/Users/demo/wheels/custom_wheel-0.1.0-py3-none-any.whl",
+      "hint": "Replace local paths with published package versions or relative editable install instructions."
+    },
+    {
+      "severity": "ERROR",
+      "code": "UNDECLARED_IMPORT",
+      "path": "train.py",
+      "line": 6,
+      "message": "imported module 'einops' (expected package 'einops') is not declared in any manifest",
+      "hint": "Add 'einops' with a pinned version to your dependency file."
+    },
+    {
+      "severity": "WARN",
+      "code": "MISSING_PYTHON_VERSION",
+      "path": "project",
+      "line": null,
+      "message": "no Python version declared (requires-python, .python-version, environment.yml, or Dockerfile)",
+      "hint": "Declare the tested Python version (e.g. requires-python = '>=3.9,<3.13' or .python-version)."
+    },
+    {
+      "severity": "WARN",
+      "code": "UNPINNED_DEPENDENCY",
+      "path": "requirements.txt",
+      "line": 2,
+      "message": "package 'pyyaml' has no exact version pin (pyyaml>=6.0)",
+      "hint": "Pin exact versions (==) in a lockfile or requirements file for reproducibility."
+    },
+    {
+      "severity": "WARN",
+      "code": "PLATFORM_SPECIFIC_DEP",
+      "path": "requirements.txt",
+      "line": 3,
+      "message": "platform-specific package 'pywin32' (Windows-only) lacks an environment marker",
+      "hint": "Guard with a PEP 508 marker (e.g. '; sys_platform == \"linux\"') or move to an optional extra."
+    },
+    {
+      "severity": "WARN",
+      "code": "DUPLICATE_DEPENDENCY",
+      "path": "requirements.txt",
+      "line": 4,
+      "message": "package 'numpy' is declared multiple times in requirements.txt (first at line 1)",
+      "hint": "Keep a single canonical specification per package in each manifest."
+    },
+    {
+      "severity": "WARN",
+      "code": "UNPINNED_VCS_DEP",
+      "path": "requirements.txt",
+      "line": 6,
+      "message": "VCS dependency 'helper-lib' is not pinned to a commit SHA or tag: git+https://github.com/example-org/helper-lib.git@main",
+      "hint": "Pin VCS dependencies with @<commit-sha> or @<tag>."
+    },
+    {
+      "severity": "INFO",
+      "code": "UNUSED_DEPENDENCY",
+      "path": "requirements.txt",
+      "line": 3,
+      "message": "declared package 'pywin32' was not directly imported in scanned .py files",
+      "hint": "Verify if it is a CLI tool, test plugin, or runtime backend; remove if obsolete."
+    },
+    {
+      "severity": "INFO",
+      "code": "UNUSED_DEPENDENCY",
+      "path": "requirements.txt",
+      "line": 6,
+      "message": "declared package 'helper-lib' was not directly imported in scanned .py files",
+      "hint": "Verify if it is a CLI tool, test plugin, or runtime backend; remove if obsolete."
+    },
+    {
+      "severity": "INFO",
+      "code": "UNUSED_DEPENDENCY",
+      "path": "requirements.txt",
+      "line": 7,
+      "message": "declared package 'scipy' was not directly imported in scanned .py files",
+      "hint": "Verify if it is a CLI tool, test plugin, or runtime backend; remove if obsolete."
+    }
+  ]
+}

@@ -1,0 +1,4 @@
+interface:
+  display_name: "EnvAudit"
+  short_description: "Audit research Python dependencies for undeclared imports, conflicts, and pins"
+  default_prompt: "Use $env-audit to statically audit this repository's Python imports, requirements.txt, pyproject.toml, and environment.yml for reproducibility risks."

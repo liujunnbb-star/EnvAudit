@@ -1,0 +1,10 @@
+package,source,line,kind,spec,exact_version,pinned,marker
+numpy,environment.yml,5,pkg,=2.0.1,2.0.1,yes,
+pyyaml,environment.yml,8,pkg,==6.0.2,6.0.2,yes,
+numpy,requirements.txt,1,pkg,==1.26.4,1.26.4,yes,
+pyyaml,requirements.txt,2,pkg,>=6.0,,no,
+pywin32,requirements.txt,3,pkg,==306,306,yes,
+numpy,requirements.txt,4,pkg,==1.26.4,1.26.4,yes,
+custom-wheel,requirements.txt,5,local,custom-wheel @ file:///C:/Users/demo/wheels/custom_wheel-0.1.0-py3-none-any.whl,,no,
+helper-lib,requirements.txt,6,vcs,git+https://github.com/example-org/helper-lib.git@main,,no,
+scipy,requirements.txt,7,pkg,==1.11.4,1.11.4,yes,

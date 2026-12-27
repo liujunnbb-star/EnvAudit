@@ -1,0 +1,8 @@
+name: synth-edge-exp
+channels:
+  - defaults
+dependencies:
+  - numpy=2.0.1
+  - pip
+  - pip:
+      - pyyaml==6.0.2

@@ -1,0 +1,7 @@
+numpy==1.26.4
+pyyaml>=6.0
+pywin32==306
+numpy==1.26.4
+custom-wheel @ file:///C:/Users/demo/wheels/custom_wheel-0.1.0-py3-none-any.whl
+git+https://github.com/example-org/helper-lib.git@main
+scipy==1.11.4
